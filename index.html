@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mockup Adaptation Matrix | GlowLab</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="campaign-header">
+        <div class="campaign-copy">
+          <p class="eyebrow">Digital production practice</p>
+          <h1>Mockup Adaptation Matrix</h1>
+          <p class="campaign-name">GlowLab Hydration Serum Campaign</p>
+          <p class="campaign-context">
+            A simple board for organizing campaign adaptations by format, size,
+            version, status, and QA notes.
+          </p>
+        </div>
+        <figure class="campaign-visual">
+          <img
+            src="assets/glowlab-serum-campaign.png"
+            alt="Fictional skincare serum product visual for the GlowLab mock campaign"
+          />
+        </figure>
+      </header>
+
+      <section class="matrix-toolbar" aria-label="Matrix controls">
+        <div class="toolbar-group">
+          <label for="statusFilter">Status</label>
+          <select id="statusFilter">
+            <option value="all">All statuses</option>
+            <option value="Draft">Draft</option>
+            <option value="In Review">In Review</option>
+            <option value="Needs Fixes">Needs Fixes</option>
+            <option value="Ready for Review">Ready for Review</option>
+            <option value="Ready for Delivery">Ready for Delivery</option>
+          </select>
+        </div>
+        <button class="toggle-button" id="qaToggle" type="button">
+          Hide QA Notes
+        </button>
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+      </section>
+
+      <section class="matrix-grid" id="matrixGrid" aria-label="Adaptation cards"></section>
+
+      <section class="content-band">
+        <div class="note-block">
+          <h2>Production Notes</h2>
+          <p>
+            This board shows how one campaign visual can be adapted into
+            different digital formats while keeping file names, sizes, versions,
+            and QA notes organized.
+          </p>
+        </div>
+        <div class="note-block">
+          <h2>What this demonstrates</h2>
+          <ul class="skills-list">
+            <li>Asset adaptation</li>
+            <li>Visual QA</li>
+            <li>File naming</li>
+            <li>Version tracking</li>
+            <li>Multi-format production</li>
+            <li>Handoff readiness</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
